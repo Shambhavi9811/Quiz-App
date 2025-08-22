@@ -1,5 +1,5 @@
 <h1># Quiz-App</h1>
-#  Quiz App
+
 
 A dynamic and responsive **Quiz App** built using **HTML**, **CSS**, and **JavaScript** — perfect for testing general knowledge or creating fun quizzes!
 
